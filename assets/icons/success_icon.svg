@@ -1,0 +1,37 @@
+<svg width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_10386_165594)">
+<rect width="100" height="100" rx="50" fill="#A9F9B2"/>
+<path d="M49.5 0V6" stroke="#10D623" stroke-linecap="round"/>
+<path d="M49.5 94V100" stroke="#10D623" stroke-linecap="round"/>
+<path d="M99.5 50L93.5 50" stroke="#10D623" stroke-linecap="round"/>
+<path d="M5.5 50L-0.5 50" stroke="#10D623" stroke-linecap="round"/>
+<path d="M84.8555 85.3555L80.6128 81.1128" stroke="#10D623" stroke-linecap="round"/>
+<path d="M18.3867 18.8867L14.1441 14.6441" stroke="#10D623" stroke-linecap="round"/>
+<path d="M14.1445 85.3555L18.3872 81.1128" stroke="#10D623" stroke-linecap="round"/>
+<path d="M80.6133 18.8867L84.8559 14.6441" stroke="#10D623" stroke-linecap="round"/>
+<path d="M62.4414 1.70312L60.8885 7.49868" stroke="#10D623" stroke-linecap="round"/>
+<path d="M38.1123 92.501L36.5594 98.2965" stroke="#10D623" stroke-linecap="round"/>
+<path d="M97.7969 62.9414L92.0013 61.3885" stroke="#10D623" stroke-linecap="round"/>
+<path d="M6.99902 38.6113L1.20347 37.0584" stroke="#10D623" stroke-linecap="round"/>
+<path d="M74.5 93.3008L71.5 88.1046" stroke="#10D623" stroke-linecap="round"/>
+<path d="M27.5 11.8945L24.5 6.69838" stroke="#10D623" stroke-linecap="round"/>
+<path d="M6.19824 75L11.3944 72" stroke="#10D623" stroke-linecap="round"/>
+<path d="M87.6055 28L92.8016 25" stroke="#10D623" stroke-linecap="round"/>
+<path d="M74.5 6.69922L71.5 11.8954" stroke="#10D623" stroke-linecap="round"/>
+<path d="M27.5 88.1055L24.5 93.3016" stroke="#10D623" stroke-linecap="round"/>
+<path d="M92.8008 75L87.6046 72" stroke="#10D623" stroke-linecap="round"/>
+<path d="M11.3945 28L6.19838 25" stroke="#10D623" stroke-linecap="round"/>
+<path d="M62.4404 98.2969L60.8875 92.5013" stroke="#10D623" stroke-linecap="round"/>
+<path d="M38.1123 7.49902L36.5594 1.70347" stroke="#10D623" stroke-linecap="round"/>
+<path d="M1.20312 62.9414L6.99868 61.3885" stroke="#10D623" stroke-linecap="round"/>
+<path d="M92.001 38.6113L97.7965 37.0584" stroke="#10D623" stroke-linecap="round"/>
+<circle cx="50" cy="50.5" r="44.5" fill="#10D623"/>
+<circle cx="50" cy="50.5" r="35.5" fill="#0EBE1F"/>
+<path d="M34.5 52.4L44.0385 62L65.5 38" stroke="#F5F5F5" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<defs>
+<clipPath id="clip0_10386_165594">
+<rect width="100" height="100" rx="50" fill="white"/>
+</clipPath>
+</defs>
+</svg>
